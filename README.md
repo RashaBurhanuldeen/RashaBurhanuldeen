@@ -22,6 +22,6 @@ Before analytics, I managed a high-volume dental practice for over four years, a
 
 ## What I'm looking for
 
-I am open to any role across data analyst, business analyst, business operations, and consulting, especially in healthcare and academia.
+I am open to any role across data analyst, business analyst, business operations, and consulting.
 
 Reach me on LinkedIn or through my resume. I am happy to walk through any project here.
